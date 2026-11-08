@@ -1,0 +1,11 @@
+Ray CPUs: 2.0
+CPUs reserved by the app at start: 1.1 of 2.0 (worst case with candidate at 3 replicas: 0.2 + 2*0.3 + 3*0.3 = 1.7)
+(a) weight=0.2: 203/1000 customers on candidate = 0.203 (allowed 0.160-0.240)
+(b) second call for 200 customers: 0 changed arm
+(c) after redeploying the identical app: 0 of 1000 customers changed arm
+(d) weight 0.2 -> 0.5: candidate share 0.513; 310 customers newly on candidate; 0 moved back to prod
+(e) 50 prod customers with X-Beta: 1 -> 50/50 on candidate; same customers without the header -> 50/50 still on prod
+extra: two processes -> hash() = 5419359202567474308 vs 1168065927376501085 (differ), bucket() = 0.02308034238386035 vs 0.02308034238386035 (same)
+
+ALL CHECKS PASSED
+[33m(raylet)[0m Task ServeController.graceful_shutdown failed. There are infinite retries remaining, so the task will be retried. Error: The actor is dead because it was killed by `ray.kill`.

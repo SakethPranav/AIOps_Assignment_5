@@ -1,0 +1,8 @@
+requests: 200 (same rows to both, one row per request)
+prod servers reports version(s): ['v1'] | candidate: ['v2']
+(i)   mean absolute difference: 9.48 min
+(ii)  requests differing by > 10 min: 35.0% (70/200)
+(iii) p95 latency  prod: 7.2 ms | candidate: 7.7 ms
+      p50 latency  prod: 5.9 ms | candidate: 5.7 ms
+extra: MAE vs actual on these rows  prod: 11.42 | candidate: 6.11
+extra: mean signed difference (candidate - prod): +0.09 min

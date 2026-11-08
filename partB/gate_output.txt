@@ -1,0 +1,12 @@
+thresholds: {'min_rel_gain': 0.03, 'max_p95_ms': 10.0, 'max_slice_regression': 0.05}
+prod      {'mae': 11.955, 'mae_rush': 19.68, 'mae_rain': 11.623, 'p95_ms': 1.225}
+candidate {'mae': 6.105, 'mae_rush': 8.58, 'mae_rain': 6.285, 'p95_ms': 1.264}
+relative MAE gain: 0.489
+criteria: {'mae_gain': True, 'latency': True, 'slice_rush': True, 'slice_rain': True}
+promote: True
+thresholds: {'min_rel_gain': 0.6, 'max_p95_ms': 10.0, 'max_slice_regression': 0.05}
+prod      {'mae': 11.955, 'mae_rush': 19.68, 'mae_rain': 11.623, 'p95_ms': 1.273}
+candidate {'mae': 6.105, 'mae_rush': 8.58, 'mae_rain': 6.285, 'p95_ms': 1.217}
+relative MAE gain: 0.489
+criteria: {'mae_gain': False, 'latency': True, 'slice_rush': True, 'slice_rain': True}
+promote: False
